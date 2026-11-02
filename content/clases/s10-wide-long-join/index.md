@@ -1,21 +1,22 @@
 ---
 title: "Sesión 10 - wide, long, join"
-subtitle: "06 de noviembre de 2025"
-excerpt: "Datos en formato transversal, longoitudinal y uniones de mallas de datos"
-date: "2025-11-05"
+subtitle: "Sesión del 05 de noviembre de 2026"
+excerpt: "Datos en formato transversal, longitudinal y uniones de mallas de datos"
 author: José Luis Texcalac Sangrador
-draft: true
+date: "2026-11-02"
+lang: es
+draft: false
 layout: single
 categories: []
 links:
 - icon: magic
   icon_pack: fas
   name: diapos
-  url: slides/S09_wide_long_joins.pdf
+  url: slides/Diapos.pdf
 - icon: flask
   icon_pack: fas
   name: lab
-  url: labs/Lab_10.pdf
+  url: labs/Lab.pdf
 ---
 
 ## Actividades para esta sesión 
