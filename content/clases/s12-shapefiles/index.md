@@ -23,6 +23,9 @@ links:
 
 **1. Descargar de Google Classroom los archivos a utilizar en clase**
 
+  - competitividad_imco_2024.xlsx
+  
+  - cdmx_shp.zip
 
 **2. Descargar QGIS** 
 
