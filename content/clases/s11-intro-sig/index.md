@@ -1,6 +1,6 @@
 ---
 title: "Sesión 11 - Introducción a los SIG"
-subtitle: "Sesión del 012 de noviembre de 2026"
+subtitle: "Sesión del 12 de noviembre de 2026"
 excerpt: "Introducción a los Sistemas de Información Geográfica"
 author: José Luis Texcalac Sangrador
 date: "2026-11-06"
@@ -12,7 +12,7 @@ links:
 - icon: magic
   icon_pack: fas
   name: diapos
-  url: slides/Diapos.pdf
+  url: slides/S11_Intro_SIG.pdf
 - icon: flask
   icon_pack: fas
   name: lab
